@@ -2,7 +2,7 @@
 
 ## 1. Yêu cầu
 
-- Visual Studio 2026 (workload "Desktop development with C++").
+- Visual Studio (workload "Desktop development with C++").
 - Python 3 và thư viện matplotlib (chỉ cần khi vẽ biểu đồ).
 
 ## 2. Cài đặt
